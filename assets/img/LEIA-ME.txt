@@ -1,0 +1,1 @@
+Coloque aqui PNG/WebP com fundo transparente dos produtos e informe em CONFIG.photos (js/intro.js).
